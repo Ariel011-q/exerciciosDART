@@ -1,0 +1,18 @@
+import 'dart:io';
+void main(){
+  stdout.write("Digite 2 numeros: "); 
+  int num1 = int.parse(stdin.readLineSync()?? "0");
+  int num2 = int.parse(stdin.readLineSync() ?? "0");
+  int resultado = 0;
+  print("Digite a operação: + para soma e - para subtração: ");
+  String? operacao = (stdin.readLineSync()?? "");
+
+if (operacao == "+"){
+  resultado = num1+num2;
+}else{
+  resultado = num1 - num2;
+}
+print("o resultado da operação é: $resultado");
+
+  //int resultado  = num1 + num2 + num3;
+}

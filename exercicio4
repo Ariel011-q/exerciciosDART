@@ -1,0 +1,14 @@
+import 'dart:io';
+void main(){
+  stdout.write("Digite seua idade: "); 
+  int idade = int.parse(stdin.readLineSync()!);
+  
+  
+  if (idade > 17){
+    print("você é maior de idade");
+  }else {
+    print("Você é menor de idade");
+  }
+
+  
+}
